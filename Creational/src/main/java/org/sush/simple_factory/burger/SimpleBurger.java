@@ -1,6 +1,6 @@
-package org.sush.simple_factory;
+package org.sush.simple_factory.burger;
 
-public class SimpleBurger implements Burger{
+public class SimpleBurger implements Burger {
 
     @Override
     public void prepare() {

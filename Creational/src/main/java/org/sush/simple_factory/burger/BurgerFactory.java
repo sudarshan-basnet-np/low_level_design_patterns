@@ -1,4 +1,4 @@
-package org.sush.simple_factory;
+package org.sush.simple_factory.burger;
 
 public class BurgerFactory {
 
