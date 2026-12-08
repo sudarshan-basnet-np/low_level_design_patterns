@@ -7,6 +7,6 @@ public class Main {
         String file = "PDF";
         ExportFileFactory fileFactory = new ExportFileFactory();
         ExportFile exportFile = fileFactory.exportFile(file);
-        exportFile.exportFile();
+        exportFile.prepare();
     }
 }

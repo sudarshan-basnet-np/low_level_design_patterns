@@ -4,7 +4,7 @@ public class PdfFile implements ExportFile{
 
 
     @Override
-    public void exportFile() {
+    public void prepare() {
         System.out.println("Pdf File Export successfully");
     }
 }
